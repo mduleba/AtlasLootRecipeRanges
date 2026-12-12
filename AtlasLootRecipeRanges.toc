@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: AtlasLoot Recipe Ranges
+## Notes: Shows AtlasLoot skill thresholds beside recipes in the profession window.
+## Dependencies: AtlasLootClassic
+## Version: 1.0.0
+
+RecipeRanges.lua
